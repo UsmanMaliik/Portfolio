@@ -1,16 +1,86 @@
-# React + Vite
+# LocTech Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website for **LocTech** — a next-generation geospatial intelligence company that bridges the gap between complex spatial data and actionable business decisions.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Animated Hero Section** — Full-screen landing with smooth Framer Motion entrance animations
+- **Services Showcase** — Bento-grid layout highlighting core GIS & spatial data expertise
+- **Tech Stack Marquee** — Auto-scrolling banner of industry-leading technologies
+- **Portfolio / Case Studies** — Real-world project highlights with results-driven metrics
+- **Products Section** — Overview of flagship products (TerraStream & RouteOptima)
+- **Contact Form** — Inquiry form for product, service, and partnership inquiries
+- **Multi-page Routing** — Home and About pages via React Router
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, Vite, Tailwind CSS |
+| Animations | Framer Motion |
+| State Management | Redux Toolkit |
+| Routing | React Router v7 |
+| Icons | Lucide React |
+| GIS / Data | Esri ArcGIS, QGIS, Google Earth Engine, PostGIS, Python |
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) v18 or later
+- npm (comes with Node.js)
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/UsmanMaliik/Portfolio.git
+cd Portfolio
+
+# Install dependencies
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+The production-ready files will be in the `dist/` folder.
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+### Linting
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── app/            # Redux store
+├── component/      # Shared UI components (Navbar, Footer, ScrollToTop)
+├── features/       # Redux slices
+├── pages/          # Route-level page components (Home, About)
+├── sections/       # Page sections (Hero, Services, Portfolio, TechStack, Contact)
+└── assets/         # Static images and media
+```
+
+## License
+
+ISC
