@@ -8,9 +8,9 @@ export default {
     extend: {
       colors: {
         brand: {
-          dark: "#020617",    // Very dark slate
-          primary: "#38bdf8", // Sky blue
-          accent: "#818cf8",  // Indigo/Purple
+          dark: "#020617",     // Very dark slate (unchanged)
+          primary: "#10b981",  // Emerald green (main theme)
+          accent: "#34d399",   // Light emerald accent (instead of purple)
         },
       },
     },

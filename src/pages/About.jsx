@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion';
-import { Target, Users, Cpu, Award } from 'lucide-react';
+import { Target, Users } from 'lucide-react';
+import Team from '../sections/Team';
 
 const About = () => {
   return (
-    <div id="about" className="pt-32 pb-24 bg-brand-dark min-h-screen">
-      <div className="container mx-auto px-6">
+    <div id="about" className="pt-32 bg-brand-dark min-h-screen">
+      <div className="container mx-auto px-6 pb-24">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -16,7 +17,7 @@ const About = () => {
           </h1>
           
           <p className="text-xl text-slate-400 mb-16 leading-relaxed">
-            LocTech was founded on the principle that spatial data is the most valuable asset of the 21st century. 
+            Location Technologies was founded on the principle that spatial data is the most valuable asset of the 21st century. 
             We bridge the gap between complex geographic data and actionable business decisions.
           </p>
 
@@ -36,6 +37,9 @@ const About = () => {
           </div>
         </motion.div>
       </div>
+      
+      {/* Team Section Added Here */}
+      <Team />
     </div>
   );
 };

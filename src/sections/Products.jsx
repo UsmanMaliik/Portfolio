@@ -1,7 +1,7 @@
+import { Link } from 'react-router-dom';
 import { Provider, useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
 import { Database, Zap, Layers, ChevronRight } from 'lucide-react';
-
 
 const Products = () => {
   const products = useSelector((state) => state.products.items);
@@ -53,13 +53,13 @@ const Products = () => {
                   ))}
                 </div>
 
-                <button className="flex items-center gap-2 text-white font-semibold group/btn">
+                <Link to={`/products/${product.id}`} className="inline-flex items-center gap-2 text-white font-semibold group/btn">
                   Explore Documentation 
                   <ChevronRight size={18} className="group-hover/btn:translate-x-1 transition-transform text-brand-primary" />
-                </button>
+                </Link>
               </div>
 
-              {/* Bottom Glow Line */}
+              {/* Bottom Green Line */}
               <div 
                 className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-transparent via-brand-primary to-transparent w-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500"
               />
